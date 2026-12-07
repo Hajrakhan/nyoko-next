@@ -1,0 +1,18 @@
+:root {
+  --kCardsColor: #201f1f;
+  --kBodyTextColor: rgba(179,180,179,255);
+  --kPrimaryButtonColor: #D5D3D4;
+  --otherGrey: #5b5a5f;
+  --popupColor: #131313;
+  --kHeadingsAndLogosColor: #EEEEEE;
+  --kTextColor: #FFFFFF;
+  --kBackgroundColor: #020202;
+  --color1: #D9D9D9;
+  --starColor: rgba(255,149,0,255);
+  --kInputFieldColor: rgba(255, 255, 255,);
+  --kAcceptButtonColor: #34C759;
+  --kCancelButtonColor: #FF453A;
+  --kBlueColor: #4F95A7;
+
+  --kPendingButtonColor: #FF9500;
+}
